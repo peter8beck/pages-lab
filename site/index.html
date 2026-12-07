@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f1">
+  <title>Pages Lab — публикация страниц</title>
+  <style>
+    :root { color-scheme: light; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #17221b; background: #f4f5f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px 20px; }
+    main { width: min(100%, 760px); }
+    .eyebrow { color: #347b42; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { max-width: 620px; margin: 18px 0 14px; font-size: clamp(40px, 8vw, 76px); line-height: .98; letter-spacing: -.055em; }
+    p { max-width: 560px; color: #536158; font-size: 18px; line-height: 1.6; }
+    .card { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 40px; padding: 24px; border: 1px solid #dce2da; border-radius: 20px; background: #fff; text-decoration: none; color: inherit; transition: transform .2s ease, border-color .2s ease; }
+    .card:hover { transform: translateY(-2px); border-color: #96b59a; }
+    .card strong { display: block; font-size: 18px; }
+    .card span { display: block; margin-top: 6px; color: #68756d; font-size: 14px; }
+    .arrow { display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: #e8f2e7; color: #286d35; font-size: 22px; }
+    footer { margin-top: 36px; color: #869188; font-size: 13px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">GitHub Pages · тестовый стенд</div>
+    <h1>Страницы публикуются автоматически.</h1>
+    <p>Добавьте готовые HTML, CSS, JavaScript и изображения в папку <code>site/</code>. Каждый push в <code>main</code> запустит деплой.</p>
+    <a class="card" href="demo/">
+      <div><strong>Открыть пример страницы</strong><span>Проверка вложенных страниц и относительных ссылок</span></div>
+      <div class="arrow" aria-hidden="true">↗</div>
+    </a>
+    <footer>Тестовая инфраструктура · содержимое можно заменить в любой момент</footer>
+  </main>
+</body>
+</html>
