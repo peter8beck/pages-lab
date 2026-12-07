@@ -1,5 +1,5 @@
 import React from 'react';
-import mascot from '../hero-octopus.webp';
+import mascot from '../octopus-hero.webp';
 
 function ArrowIcon() {
   return (
