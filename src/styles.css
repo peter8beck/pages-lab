@@ -116,3 +116,40 @@ a:focus-visible { outline: 3px solid #118a2a; outline-offset: 4px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+
+/* Hero: let the mascot sit directly on the page canvas. */
+.visual-card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.visual-card__label,
+.visual-card__caption,
+.visual-orbit,
+.visual-spark { display: none; }
+.visual-card__image {
+  height: 100%;
+  max-height: 520px;
+  flex: 1 1 auto;
+}
+.float-tag {
+  padding: 8px 11px;
+  border-radius: 999px;
+  box-shadow: 0 5px 16px rgba(31, 62, 38, .07);
+  font-size: 11px;
+}
+.float-tag--top { top: 16%; right: -1%; }
+.float-tag--bottom { bottom: 14%; left: -2%; }
+
+@media (max-width: 960px) {
+  .visual-card__image { max-height: 460px; }
+}
+
+@media (max-width: 700px) {
+  .visual-card__image { max-height: 360px; }
+  .float-tag { padding: 7px 9px; font-size: 9px; }
+  .float-tag--top { top: 12%; right: 0; }
+  .float-tag--bottom { bottom: 10%; left: 0; }
+}
